@@ -1,0 +1,14 @@
+C:\ProyectosGit\POO C#\Ejercicio_Abstracción\EjercicioAbstraccion\bin\Debug\net8.0\EjercicioAbstraccion.exe
+C:\ProyectosGit\POO C#\Ejercicio_Abstracción\EjercicioAbstraccion\bin\Debug\net8.0\EjercicioAbstraccion.deps.json
+C:\ProyectosGit\POO C#\Ejercicio_Abstracción\EjercicioAbstraccion\bin\Debug\net8.0\EjercicioAbstraccion.runtimeconfig.json
+C:\ProyectosGit\POO C#\Ejercicio_Abstracción\EjercicioAbstraccion\bin\Debug\net8.0\EjercicioAbstraccion.dll
+C:\ProyectosGit\POO C#\Ejercicio_Abstracción\EjercicioAbstraccion\bin\Debug\net8.0\EjercicioAbstraccion.pdb
+C:\ProyectosGit\POO C#\Ejercicio_Abstracción\EjercicioAbstraccion\obj\Debug\net8.0\EjercicioAbstraccion.GeneratedMSBuildEditorConfig.editorconfig
+C:\ProyectosGit\POO C#\Ejercicio_Abstracción\EjercicioAbstraccion\obj\Debug\net8.0\EjercicioAbstraccion.AssemblyInfoInputs.cache
+C:\ProyectosGit\POO C#\Ejercicio_Abstracción\EjercicioAbstraccion\obj\Debug\net8.0\EjercicioAbstraccion.AssemblyInfo.cs
+C:\ProyectosGit\POO C#\Ejercicio_Abstracción\EjercicioAbstraccion\obj\Debug\net8.0\EjercicioAbstraccion.csproj.CoreCompileInputs.cache
+C:\ProyectosGit\POO C#\Ejercicio_Abstracción\EjercicioAbstraccion\obj\Debug\net8.0\EjercicioAbstraccion.dll
+C:\ProyectosGit\POO C#\Ejercicio_Abstracción\EjercicioAbstraccion\obj\Debug\net8.0\refint\EjercicioAbstraccion.dll
+C:\ProyectosGit\POO C#\Ejercicio_Abstracción\EjercicioAbstraccion\obj\Debug\net8.0\EjercicioAbstraccion.pdb
+C:\ProyectosGit\POO C#\Ejercicio_Abstracción\EjercicioAbstraccion\obj\Debug\net8.0\EjercicioAbstraccion.genruntimeconfig.cache
+C:\ProyectosGit\POO C#\Ejercicio_Abstracción\EjercicioAbstraccion\obj\Debug\net8.0\ref\EjercicioAbstraccion.dll
